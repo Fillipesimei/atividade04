@@ -1,3 +1,8 @@
+//Fillipe Símei Souza Ribeiro
+//1261940446
+
+
+
 public class Pet {
     String nome;
     String especie;
